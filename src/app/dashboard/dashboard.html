@@ -1,0 +1,25 @@
+<div class="dashboard-layout">
+
+  <div class="sidebar">
+    <a routerLink="/home">Home</a>
+    <a routerLink="/profile">Profile</a>
+    <a routerLink="/dashboard">Dashboard</a>
+    <a routerLink="/login">Logout</a>
+  </div>
+
+  <div class="main-content">
+    <p>Overview of user statistics</p>
+
+    <div class="dashboard-container">
+      <div class="chart-card">
+        <h3>Gender Distribution</h3>
+        <canvas id="genderChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Country Distribution</h3>
+        <canvas id="countryChart"></canvas>
+      </div>
+    </div>
+  </div>
+</div>

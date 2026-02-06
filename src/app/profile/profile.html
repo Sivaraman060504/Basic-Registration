@@ -1,0 +1,42 @@
+<div class="profile-layout">
+
+  <div class="sidebar">
+    <a routerLink="/home">Home</a>
+    <a routerLink="/profile">Profile</a>
+    <a routerLink="/dashboard">Dashboard</a>
+    <a routerLink="/login">Logout</a>
+  </div>
+
+
+  <div class="main-content">
+    <h2>User Profile</h2>
+
+    <form (ngSubmit)="updateProfile()" class="profile-form">
+      <label>Name:</label>
+      <input type="text" [(ngModel)]="profile.name" name="name"><br>
+
+      <label>Email:</label>
+      <input type="email" [(ngModel)]="profile.email" name="email"><br>
+
+      <label>Phone:</label>
+      <input type="text" [(ngModel)]="profile.phonenumber" name="phonenumber"><br>
+
+      <label>Gender:</label>
+      <input type="text" [(ngModel)]="profile.gender" name="gender"><br>
+
+      <label>Address:</label>
+      <input type="text" [(ngModel)]="profile.address" name="address"><br>
+
+      <label>City:</label>
+      <input type="text" [(ngModel)]="profile.city" name="city"><br>
+
+      <label>Pincode:</label>
+      <input type="text" [(ngModel)]="profile.pincode" name="pincode"><br>
+
+      <label>Country:</label>
+      <input type="text" [(ngModel)]="profile.country" name="country"><br>
+
+      <button type="submit">Update</button>
+    </form>
+  </div>
+</div>
